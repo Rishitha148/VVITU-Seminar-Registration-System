@@ -1,0 +1,6 @@
+{
+  "name": "Seminar Registration & Management System",
+  "description": "Comprehensive collegiate seminar registration portal and event management system with role-based access, automated seat tracking, registration IDs, digital passes, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
